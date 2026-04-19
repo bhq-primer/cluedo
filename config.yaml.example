@@ -1,0 +1,3 @@
+anthropic_api_key: "YOUR_API_KEY_HERE"
+# proxy_url: "http://localhost:8080"   # uncomment to route API calls through a proxy (e.g., mitmproxy)
+# insecure_tls: false                  # set to true for HTTPS-intercepting proxies
